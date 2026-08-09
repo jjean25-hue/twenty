@@ -482,6 +482,22 @@ export const STANDARD_COMMAND_MENU_ITEMS = {
     engineComponentKey: EngineComponentKey.TIDY_UP_WORKFLOW,
     hotKeys: null,
   },
+  importWorkflow: {
+    universalIdentifier: 'f3a2b1c0-d4e5-4f6a-7b8c-9d0e1f2a3b4c',
+    label: 'Import Workflow',
+    icon: 'IconFileImport',
+    isPinned: false,
+    position: 67,
+    shortLabel: 'Import',
+    availabilityType: CommandMenuItemAvailabilityType.GLOBAL_OBJECT_CONTEXT,
+    conditionalAvailabilityExpression:
+      'pageType == "INDEX_PAGE" and not hasAnySoftDeleteFilterOnView',
+    availabilityObjectMetadataUniversalIdentifier:
+      STANDARD_OBJECTS.workflow.universalIdentifier,
+    frontComponentUniversalIdentifier: null,
+    engineComponentKey: EngineComponentKey.IMPORT_WORKFLOW,
+    hotKeys: null,
+  },
   duplicateWorkflow: {
     universalIdentifier: '91094438-b4c2-46ad-a23b-8af4b23ba514',
     label: 'Duplicate Workflow',

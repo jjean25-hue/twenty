@@ -19,6 +19,7 @@ import { CreateNewIndexRecordNoSelectionRecordCommand } from '@/command-menu-ite
 import { CreateNewViewNoSelectionRecordCommand } from '@/command-menu-item/engine-command/record/no-selection/components/CreateNewViewNoSelectionRecordCommand';
 import { HideDeletedRecordsNoSelectionRecordCommand } from '@/command-menu-item/engine-command/record/no-selection/components/HideDeletedRecordsNoSelectionRecordCommand';
 import { ImportRecordsNoSelectionRecordCommand } from '@/command-menu-item/engine-command/record/no-selection/components/ImportRecordsNoSelectionRecordCommand';
+import { ImportWorkflowNoSelectionRecordCommand } from '@/command-menu-item/engine-command/record/no-selection/components/ImportWorkflowNoSelectionRecordCommand';
 import { SeeDeletedRecordsNoSelectionRecordCommand } from '@/command-menu-item/engine-command/record/no-selection/components/SeeDeletedRecordsNoSelectionRecordCommand';
 import { AddToFavoritesSingleRecordCommand } from '@/command-menu-item/engine-command/record/single-record/components/AddToFavoritesSingleRecordCommand';
 import { ExportNoteSingleRecordCommand } from '@/command-menu-item/engine-command/record/single-record/components/ExportNoteSingleRecordCommand';
@@ -112,6 +113,9 @@ export const ENGINE_COMPONENT_KEY_COMPONENT_MAP: Record<
   ),
   [EngineComponentKey.IMPORT_RECORDS]: (
     <ImportRecordsNoSelectionRecordCommand />
+  ),
+  [EngineComponentKey.IMPORT_WORKFLOW]: (
+    <ImportWorkflowNoSelectionRecordCommand />
   ),
   [EngineComponentKey.EXPORT_VIEW]: <ExportRecordsCommand />,
   [EngineComponentKey.SEE_DELETED_RECORDS]: (
